@@ -98,14 +98,15 @@ I am the **Founder of OpenMindAI Technologies Ltd.**, building practical AI soft
 <!-- ORCID-PUBLICATIONS:START -->
 ## <code>Research & Publications</code>
 
-<a href="https://orcid.org/0009-0003-7730-3202"><img src="./assets/research/orcid-stats.svg" width="100%" alt="ORCID research statistics: 27 public works, 2 published, 25 preprints" /></a>
+<a href="https://orcid.org/0009-0003-7730-3202"><img src="./assets/research/orcid-stats.svg" width="100%" alt="ORCID research statistics: 28 public works, 3 published, 25 preprints" /></a>
 
-> Automatically synchronized from my public [ORCID record](https://orcid.org/0009-0003-7730-3202) every 6 hours. Last sync: **13 Dec 2026, 21:53 UTC**.
+> Automatically synchronized from my public [ORCID record](https://orcid.org/0009-0003-7730-3202) every 6 hours. Last sync: **14 Dec 2026, 14:25 UTC**.
 
 ### Published Works
 
-1. **[A POST-QUANTUM BLOCKCHAIN FRAMEWORK FOR CONNECTED SMART VEHICLES](https://doi.org/10.58168/intinfsys2026_88-95)** — *INTELLECTUAL INFORMATION SYSTEMS: FROM THEORY TO PRACTICE – 2026 : Proceedings of the International Scientific and Practical Conference, Voronezh, July 02, 2026* · 2026-10-14 · `Conference Paper`
-2. **[ACOUSTIC LOCALIZATION FOR DECENTRALIZED SWARMS OF UNMANNED AERIAL VEHICLES IN THE ABSENCE OF GPS](https://doi.org/10.58168/mist2026_1425-1432)** — *MODELING INFORMATION SYSTEMS AND TECHNOLOGIES – 2026 : Proceedings of the International Scientific and Practical Conference dedicated to the 5th anniversary of the Faculty of Computer Science and Technology, Voronezh, Marth 30, 2026* · 2026-06-30 · `Conference Paper`
+1. **[Policy-gated firmware trust and anti-rollback resilience for autonomous UAV edge platforms: a software validation study](https://doi.org/10.1038/s41598-026-78674-0)** — *Scientific Reports* · 2026-11-14 · `Journal Article`
+2. **[A POST-QUANTUM BLOCKCHAIN FRAMEWORK FOR CONNECTED SMART VEHICLES](https://doi.org/10.58168/intinfsys2026_88-95)** — *INTELLECTUAL INFORMATION SYSTEMS: FROM THEORY TO PRACTICE – 2026 : Proceedings of the International Scientific and Practical Conference, Voronezh, July 02, 2026* · 2026-10-14 · `Conference Paper`
+3. **[ACOUSTIC LOCALIZATION FOR DECENTRALIZED SWARMS OF UNMANNED AERIAL VEHICLES IN THE ABSENCE OF GPS](https://doi.org/10.58168/mist2026_1425-1432)** — *MODELING INFORMATION SYSTEMS AND TECHNOLOGIES – 2026 : Proceedings of the International Scientific and Practical Conference dedicated to the 5th anniversary of the Faculty of Computer Science and Technology, Voronezh, Marth 30, 2026* · 2026-06-30 · `Conference Paper`
 
 ### Preprints
 
