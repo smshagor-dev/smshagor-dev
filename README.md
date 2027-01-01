@@ -100,7 +100,7 @@ I am the **Founder of OpenMindAI Technologies Ltd.**, building practical AI soft
 
 <a href="https://orcid.org/0009-0003-7730-3202"><img src="./assets/research/orcid-stats.svg" width="100%" alt="ORCID research statistics: 28 public works, 3 published, 25 preprints" /></a>
 
-> Automatically synchronized from my public [ORCID record](https://orcid.org/0009-0003-7730-3202) every 6 hours. Last sync: **01 Jan 2027, 07:10 UTC**.
+> Automatically synchronized from my public [ORCID record](https://orcid.org/0009-0003-7730-3202) every 6 hours. Last sync: **01 Jan 2027, 19:59 UTC**.
 
 ### Published Works
 
